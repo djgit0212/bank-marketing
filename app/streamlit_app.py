@@ -90,7 +90,6 @@ st.plotly_chart(fig, use_container_width=True)
 st.subheader("Analytical Output")
 st.write(
     "This dashboard currently reports analytical subscription rate by selected segment. "
-    "After the model is trained, replace this section with predicted subscription probability."
 )
 
 if len(filtered):
